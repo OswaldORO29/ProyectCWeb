@@ -1,0 +1,123 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+  background-color: #F8FAFC;
+  color: #0F172A;
+  box-sizing: border-box;
+}
+
+.login-card {
+  background-color: #FFFFFF;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  border-top: 4px solid #DC2626;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+}
+
+.login-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #B91C1C;
+  background-color: #FEF2F2;
+  border: 1px solid #FECACA;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.login-title {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #0F172A;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.login-error {
+  background-color: #FEF2F2;
+  border: 1px solid #FCA5A5;
+  color: #B91C1C;
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.login-group {
+  margin-bottom: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.login-label {
+  color: #334155;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.login-input {
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.login-input:focus {
+  border-color: #DC2626;
+}
+
+.login-input-disabled {
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #E2E8F0;
+  background-color: #F1F5F9;
+  color: #64748B;
+  font-size: 0.88rem;
+  cursor: not-allowed;
+}
+
+.login-button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #DC2626;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.login-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  margin-top: 1.25rem;
+  margin-bottom: 0;
+  text-align: center;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.login-link {
+  color: #B91C1C;
+  font-weight: 600;
+  text-decoration: none;
+}

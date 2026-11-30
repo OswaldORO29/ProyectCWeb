@@ -1,0 +1,176 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1.5rem;
+  background-color: #F8FAFC;
+  color: #0F172A;
+  box-sizing: border-box;
+}
+
+.register-card {
+  background-color: #FFFFFF;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  border-top: 4px solid #DC2626;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  width: 100%;
+  max-width: 440px;
+  box-sizing: border-box;
+}
+
+.register-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.register-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: #DC2626;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-brand-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #0F172A;
+}
+
+.register-brand-sub {
+  font-size: 0.8rem;
+  color: #64748B;
+}
+
+.register-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #B91C1C;
+  background-color: #FEF2F2;
+  border: 1px solid #FECACA;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.register-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.register-subtitle {
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.register-error {
+  background-color: #FEF2F2;
+  border: 1px solid #FCA5A5;
+  color: #B91C1C;
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.register-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.register-label {
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.register-input {
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.register-input:focus,
+.register-password-input:focus {
+  border-color: #DC2626;
+}
+
+.register-password-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.register-password-input {
+  flex: 1;
+  padding: 0.7rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.register-toggle-btn {
+  padding: 0 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #CBD5E1;
+  background-color: #F1F5F9;
+  color: #334155;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #DC2626;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+
+.register-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.register-footer {
+  margin-top: 1.15rem;
+  margin-bottom: 0;
+  text-align: center;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.register-link {
+  color: #B91C1C;
+  font-weight: 600;
+  text-decoration: none;
+}
