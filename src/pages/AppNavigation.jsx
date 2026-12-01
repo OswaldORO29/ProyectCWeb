@@ -1,7 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import Login from "./login";
 import Register from "./register";
-import LabsGridPage from "./labsGridPage";
+import LabsGridPage from "./LabsGridPage";
 import ActiveSessionPage from "./ActiveSessionPage";
 import AdminPage from "./AdminPage"; 
 
